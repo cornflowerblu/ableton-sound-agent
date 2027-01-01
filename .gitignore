@@ -1,0 +1,47 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local catalog, database snapshots & rendered previews
+.sound-design-agent/
+rendered_previews/
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+
+# Audio, DAW projects & commercial/user presets (allow synthetic test fixtures only)
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.als
+*.alc
+*.adg
+*.adv
+*.vstpreset
+*.fxp
+*.fxb
+*.nksf
+*.nksfx
+*.nksr
+*.vital
+!tests/fixtures/**
+
+# OS
+.DS_Store
